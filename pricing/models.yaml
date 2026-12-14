@@ -61,6 +61,22 @@ models:
     last_updated: "2026-05-12"
     source_url: "https://aws.amazon.com/bedrock/pricing/"
 
+  bedrock/us.anthropic.claude-haiku-5-5:
+    input_rate_per_1k_tokens: 0.00011
+    output_rate_per_1k_tokens: 0.00055
+    cache_write_rate_per_1k_tokens: 0.0001375
+    cache_write_1h_rate_per_1k_tokens: 0.00022
+    cache_read_rate_per_1k_tokens: 0.000011
+    long_prompt_tier:
+      threshold_tokens: 100000
+      input_rate_per_1k_tokens: 0.00055
+      output_rate_per_1k_tokens: 0.00275
+      cache_write_rate_per_1k_tokens: 0.0006875
+      cache_write_1h_rate_per_1k_tokens: 0.0011
+      cache_read_rate_per_1k_tokens: 0.000055
+    last_updated: "2026-12-14"
+    source_url: "https://platform.claude.com/docs/en/about-claude/pricing"
+
   openrouter/anthropic/claude-haiku-4.5:
     input_rate_per_1k_tokens: 0.001
     output_rate_per_1k_tokens: 0.005

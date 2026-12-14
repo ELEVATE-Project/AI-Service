@@ -62,8 +62,6 @@ models:
     source_url: "https://aws.amazon.com/bedrock/pricing/"
 
   bedrock/us.anthropic.claude-haiku-5-5:
-    # The AWS pricing page has no Haiku 5.5 row yet. These are the direct Anthropic
-    # rates plus the 10% premium Bedrock charges on regional (us.) endpoints.
     input_rate_per_1k_tokens: 0.00011
     output_rate_per_1k_tokens: 0.00055
     cache_write_rate_per_1k_tokens: 0.0001375
